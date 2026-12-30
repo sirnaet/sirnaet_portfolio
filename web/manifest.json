@@ -1,0 +1,35 @@
+{
+    "name": "sirnaet_portfolio",
+    "short_name": "sirnaet_portfolio",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0175C2",
+    "theme_color": "#0175C2",
+    "description": "Personal Portfolio Website",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "sirnaet.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "sirnaet.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "sirnaet.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "sirnaet.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
