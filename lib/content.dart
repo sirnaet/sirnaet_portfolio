@@ -46,16 +46,18 @@ class Experience {
 const projects = [
   Project(
     'FedhaSmart',
-    'A web application for managing and tracking one\'s finances with a dashboard, and analytics.'
+    'A web application for managing and tracking one\'s finances with a dashboard, and analytics. '
     'It allows the user to input their incomes, expenses, budgets and savings.',
-    ['React', 'Supabase']
+    ['React', 'Supabase'],
+    url: 'https://github.com/sirnaet/Fedha-Smart'
   ),
   Project(
     'SchoolBloom',
-    'School management for Kenya\'s Competency-Based Curriculum, with separate '
+    'School management system for Kenya\'s Competency-Based Curriculum, with separate '
         'access for super admins, administrators, teachers and parents. '
         'Co-authored third-year project.',
     ['React', 'Supabase', 'PostgreSQL', 'Row-level security'],
+    url: 'https://github.com/SchoolBloom/cbc-sms'
   ),
   Project(
     'Tendy',
@@ -63,18 +65,21 @@ const projects = [
         'warns you as you near the absence limit.',
     ['Python', 'Firebase'],
     status: 'In progress',
+    url: 'https://github.com/sirnaet/Tendy'
   ),
   Project(
     'BaristaBot',
     'Suggests drinks from a 27-item menu using weighted-distance matching and '
         'k-means clustering, with a chat-style Android app planned.',
     ['Python', 'Machine learning', 'Kotlin'],
+    url: 'https://github.com/sirnaet/baristabot'
   ),
   Project(
     'SMShare',
     'A personal tap-to-share contact application making use of the phone\'s NFC chip to share my contacts with anyone by just a tap.',
-    ['Kotlin']
-  )
+    ['Kotlin'],
+    url: 'https://github.com/sirnaet/tapcard'
+  ),
 ];
 
 const experiences = [
