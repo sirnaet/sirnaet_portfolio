@@ -172,6 +172,7 @@ class Experiences extends StatelessWidget {
         for (final experience in experiences)
           HoverCard(
             accent: cyan,
+            onTap: experience.url.isEmpty ? null : () => open(experience.url),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
