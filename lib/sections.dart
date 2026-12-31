@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
+import 'package:url_launcher/link.dart';
 
 import 'content.dart';
 import 'effects.dart';
@@ -123,11 +124,15 @@ class Projects extends StatelessWidget {
       columns: 2,
       children: [
         for (var i = 0; i < projects.length; i++)
-          HoverCard(
+         Link(
+            uri: projects[i].url.isEmpty ? null : Uri.parse(projects[i].url),
+            target: LinkTarget.blank,
+            builder: (context, followLink) => HoverCard(
             accent: accents[i % accents.length],
-            onTap: projects[i].url.isEmpty ? null : () => open(projects[i].url),
+            onTap: followLink,
             child: _ProjectBody(projects[i]),
-          ),
+    ),
+),
       ],
     );
   }
@@ -170,34 +175,37 @@ class Experiences extends StatelessWidget {
     return CardGrid(
       children: [
         for (final experience in experiences)
-          HoverCard(
+          Link(
+            uri: experience.url.isEmpty ? null : Uri.parse(experience.url),
+            target: LinkTarget.blank,
+            builder: (context, followLink) => HoverCard(
             accent: cyan,
-            onTap: experience.url.isEmpty ? null : () => open(experience.url),
+            onTap: followLink,
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                if (experience.time != null) ...[
-                  Text(experience.time!, style: mono(size: 12, color: cyan)),
-                  const SizedBox(height: 8),
+                children: [
+                  if (experience.time != null) ...[
+                     Text(experience.time!, style: mono(size: 12, color: cyan)),
+                       const SizedBox(height: 8),
+                  ],
+                  Text(
+                    experience.title,
+                     style: const TextStyle(fontSize: 21, fontWeight: FontWeight.bold),
+                  ),
+                  const SizedBox(height: 6),
+                  Text(
+                     experience.organization,
+                      style: mono(size: 14, weight: FontWeight.bold, color: green),
+                  ),
+                  const SizedBox(height: 12),
+                  Text(
+                     experience.summary,
+                     style: const TextStyle(color: muted, height: 1.5),
+                  ),
                 ],
-                Text(
-                  experience.title,
-                  style: const TextStyle(
-                      fontSize: 21, fontWeight: FontWeight.bold),
-                ),
-                const SizedBox(height: 6),
-                Text(
-                  experience.organization,
-                  style: mono(size: 14, weight: FontWeight.bold, color: green),
-                ),
-                const SizedBox(height: 12),
-                Text(
-                  experience.summary,
-                  style: const TextStyle(color: muted, height: 1.5),
-                ),
-              ],
             ),
           ),
+         ),  
       ],
     );
   }
