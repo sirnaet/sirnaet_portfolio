@@ -120,6 +120,7 @@ class Projects extends StatelessWidget {
   Widget build(BuildContext context) {
     const accents = [green, violet, cyan];
     return CardGrid(
+      columns: 2,
       children: [
         for (var i = 0; i < projects.length; i++)
           HoverCard(
@@ -167,7 +168,6 @@ class Experiences extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return CardGrid(
-      columns: 2,
       children: [
         for (final experience in experiences)
           HoverCard(
@@ -225,6 +225,7 @@ class Skills extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return CardGrid(
+      columns: 2,
       children: [
         for (final group in skills.entries)
           HoverCard(

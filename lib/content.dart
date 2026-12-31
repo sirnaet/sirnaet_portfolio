@@ -16,7 +16,7 @@ const roles = [
   'Software Engineer',
   'Informatics & Computer Science',
   'Web & Mobile App builder',
-  'IoT and Security Enthusiast',
+  'IoT & Security Enthusiast',
 ];
 
 const about =
@@ -93,9 +93,10 @@ const experiences = [
 ];
 
 const skills = {
-  'Languages': ['JavaScript', 'Python', 'C++', 'Kotlin', 'Flutter'],
-  'Web & data': ['React', 'Supabase', 'PostgreSQL', 'Firebase'],
-  'Also': ['Computer Graphics', 'Docker (learning)', 'Cybersecurity (learning)', 'Arduino & ESP32 (learning)', 'Research'],
+  'Languages': ['JavaScript','TypeScript', 'Python', 'C++', 'Kotlin', 'Dart'],
+  'Web & Mobile': ['React', 'Flutter', 'Supabase', 'PostgreSQL', 'Firebase'],
+  'Tools & platforms': ['Git', 'Linux', 'Docker(learning)'],
+  'Hardware & More': ['Computer Graphics', 'Arduino & ESP32', 'Cybersecurity(learning)'],
 };
 
 // Freelance offer: keep only what you are happy to be hired for.
